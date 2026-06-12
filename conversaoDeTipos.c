@@ -22,7 +22,7 @@ int main(){
 	printf("O valor da soma entre %d e %d = %d\n", num1,num2,num1 + num2);
 	//divisao inteira
 	printf("O valor da divisao inteira entre %d e %d = %d\n", num1,num2,num1 / num2);
-	printf("O valor da divisao real entre %d e %d = %f\n", num1,num2,(float)num1 / num2);
+	printf("O valor da divisao real entre %d e %d = %.2f\n", num1,num2,(float)num1 / num2);
 	
 	return 0;
 }
